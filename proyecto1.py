@@ -70,3 +70,8 @@ def permute(s, step=0):
         # Intercambio y llamada recursiva n veces
         permute(s_copy, step + 1)
 
+# Ejercicio 8 O(2 a la n)  - Fibonacci (Recursivo simple)
+# Algoritmo: Calcular Fibonacci llamando a los números anteriores
+def fibo(n):
+    if n <= 1: return n
+    return fibo(n-1) + fibo(n-2)
