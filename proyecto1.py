@@ -1,4 +1,4 @@
-
+from heapq import merge
 
 
 # Ejercicio 1 O(lg n) - Búsqueda Binaria
@@ -26,3 +26,12 @@ def merge_sort(arr):
     L = merge_sort(arr[:mid])
     R = merge_sort(arr[mid:])
     return merge(L, R) # merge es O(n)
+
+# Ejercicio 4 O(n2)  - Bubble Sort (Recursivo)
+# Algoritmo: Pasar por el arreglo n veces, comparando elementos adyacentes
+def bubble_sort(arr, n):
+    if n == 1: return
+    for i in range(n-1): # O(n)
+        if arr[i] > arr[i+1]:
+            arr[i], arr[i+1] = arr[i+1], arr[i]
+    bubble_sort(arr, n-1)
