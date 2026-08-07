@@ -17,3 +17,12 @@ def linear_search(arr, n, i):
     if i >= n: return -1
     if arr[i] == "objetivo": return i
     return linear_search(arr, n, i + 1)
+
+# Ejercicio 3 O(n*log n)  - Merge Sort
+# Algoritmo: Dividir el arreglo en dos mitades y ordenarlas recursiamente y luego mezclarlas (proceso de mezcla tomando O(n))
+def merge_sort(arr):
+    if len(arr) <= 1: return arr
+    mid = len(arr) // 2
+    L = merge_sort(arr[:mid])
+    R = merge_sort(arr[mid:])
+    return merge(L, R) # merge es O(n)
