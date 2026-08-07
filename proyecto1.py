@@ -61,3 +61,12 @@ def complejidad_n10(n):
             
     # Llamada recursiva: T(n-1)
     complejidad_n10(n - 1)
+
+# Ejercicio 7 O(n!)  - Permutaciones
+# Algoritmo: Generar las permutaciones posibles de una cadena de texto
+def permute(s, step=0):
+    if step == len(s): print("".join(s))
+    for i in range(step, len(s)):
+        # Intercambio y llamada recursiva n veces
+        permute(s_copy, step + 1)
+
