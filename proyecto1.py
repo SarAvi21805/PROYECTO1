@@ -10,3 +10,10 @@ def binary_search(arr, low, high, x):
         elif arr[mid] > x: return binary_search(arr, low, mid - 1, x)
         else: return binary_search(arr, mid + 1, high, x)
     return -1
+
+# Ejercicio 2 O(n)  - Búsqueda Lineal (Recursiva)
+# Algoritmo: Recorrer un arreglo un elemento a la vez
+def linear_search(arr, n, i):
+    if i >= n: return -1
+    if arr[i] == "objetivo": return i
+    return linear_search(arr, n, i + 1)
