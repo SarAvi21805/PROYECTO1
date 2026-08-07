@@ -49,3 +49,15 @@ def complejidad_n3(n):
             
     # Llamada recursiva: T(n-1)
     complejidad_n3(n - 1)
+
+# Ejercicio 6 O(n10) - Dies bucles anidados
+def complejidad_n10(n):
+    if n <= 0:
+        return
+    
+    # Trabajo de grado 9: O(n^9)
+    for i in range(n**9):
+        pass # Simulación de procesamiento
+            
+    # Llamada recursiva: T(n-1)
+    complejidad_n10(n - 1)
