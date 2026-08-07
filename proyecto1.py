@@ -1,4 +1,5 @@
 from heapq import merge
+import time
 
 
 # Ejercicio 1 O(lg n) - Búsqueda Binaria
@@ -35,3 +36,16 @@ def bubble_sort(arr, n):
         if arr[i] > arr[i+1]:
             arr[i], arr[i+1] = arr[i+1], arr[i]
     bubble_sort(arr, n-1)
+
+# Ejercicio 5 O(n3) - Multiplicación de Matrices (Naive) o Triple Bucle
+def complejidad_n3(n):
+    if n <= 0:
+        return
+    
+    # Dos bucles anidados representan "n^2"
+    for i in range(n):
+        for j in range(n):
+            _ = i * j  # Operación simple
+            
+    # Llamada recursiva: T(n-1)
+    complejidad_n3(n - 1)
